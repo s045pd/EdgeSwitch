@@ -1,0 +1,21 @@
+name: 功能建议 / Feature request
+description: 描述遇到的问题和希望改进的流程
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的问题 / Problem
+      description: 请描述真实使用场景，不要包含个人节点或凭据。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案 / Proposal
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 已考虑的替代方式 / Alternatives

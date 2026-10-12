@@ -1,0 +1,46 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Core", "src\EdgeSwitch.Core\EdgeSwitch.Core.csproj", "{EAEBC358-F03B-5712-B9F9-7661569F3089}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Network", "src\EdgeSwitch.Network\EdgeSwitch.Network.csproj", "{5180C26C-6F1C-5411-9C63-ADF9F666AF51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Platform", "src\EdgeSwitch.Platform\EdgeSwitch.Platform.csproj", "{6D325F93-A7D0-53EA-8376-362B54EE90FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Writer", "src\EdgeSwitch.Writer\EdgeSwitch.Writer.csproj", "{537F71E2-5BB1-55DC-912E-1B57120111C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Windows", "src\EdgeSwitch.Windows\EdgeSwitch.Windows.csproj", "{DFEFE7F7-A9B9-5282-8272-9343CCC924D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EdgeSwitch.Tests", "tests\EdgeSwitch.Tests\EdgeSwitch.Tests.csproj", "{811307B9-A09B-5580-9729-3433FB32C458}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EAEBC358-F03B-5712-B9F9-7661569F3089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAEBC358-F03B-5712-B9F9-7661569F3089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAEBC358-F03B-5712-B9F9-7661569F3089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAEBC358-F03B-5712-B9F9-7661569F3089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5180C26C-6F1C-5411-9C63-ADF9F666AF51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5180C26C-6F1C-5411-9C63-ADF9F666AF51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5180C26C-6F1C-5411-9C63-ADF9F666AF51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5180C26C-6F1C-5411-9C63-ADF9F666AF51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D325F93-A7D0-53EA-8376-362B54EE90FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D325F93-A7D0-53EA-8376-362B54EE90FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D325F93-A7D0-53EA-8376-362B54EE90FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D325F93-A7D0-53EA-8376-362B54EE90FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{537F71E2-5BB1-55DC-912E-1B57120111C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{537F71E2-5BB1-55DC-912E-1B57120111C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{537F71E2-5BB1-55DC-912E-1B57120111C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{537F71E2-5BB1-55DC-912E-1B57120111C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFEFE7F7-A9B9-5282-8272-9343CCC924D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFEFE7F7-A9B9-5282-8272-9343CCC924D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFEFE7F7-A9B9-5282-8272-9343CCC924D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFEFE7F7-A9B9-5282-8272-9343CCC924D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{811307B9-A09B-5580-9729-3433FB32C458}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{811307B9-A09B-5580-9729-3433FB32C458}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{811307B9-A09B-5580-9729-3433FB32C458}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{811307B9-A09B-5580-9729-3433FB32C458}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

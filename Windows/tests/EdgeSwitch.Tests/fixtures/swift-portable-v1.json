@@ -1,0 +1,44 @@
+{
+  "domains" : [
+    {
+      "candidates" : [
+        {
+          "addedAt" : 0.125,
+          "cdn" : {
+            "cidr" : "104.16.0.0/13",
+            "queriedAt" : 86400.5,
+            "sourceURL" : "https://api.cloudflare.com/client/v4/ips"
+          },
+          "dns" : {
+            "queriedAt" : 86400,
+            "recordType" : "A",
+            "resolver" : "Google DNS",
+            "ttl" : 60
+          },
+          "dnsSources" : [
+            {
+              "queriedAt" : 86400,
+              "recordType" : "A",
+              "resolver" : "Google DNS",
+              "ttl" : 60
+            }
+          ],
+          "id" : "22222222-2222-2222-2222-222222222222",
+          "ip" : "104.16.0.1",
+          "source" : "dns"
+        }
+      ],
+      "hostname" : "example.com",
+      "id" : "11111111-1111-1111-1111-111111111111",
+      "note" : "Swift v1 numeric-date contract",
+      "settings" : {
+        "expectedStatusCodes" : [200, 204],
+        "mode" : "websocket",
+        "path" : "/node/ws?ed=2048",
+        "port" : 8443,
+        "scheme" : "https"
+      }
+    }
+  ],
+  "version" : 1
+}

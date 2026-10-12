@@ -1,0 +1,100 @@
+name: EdgeSwitch
+options:
+  bundleIdPrefix: com.edgeswitch
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: NO
+    CLANG_ENABLE_MODULES: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  EdgeSwitchCore:
+    path: .
+targets:
+  EdgeSwitch:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/EdgeSwitchApp
+      - path: Resources/AppIcon.icns
+        buildPhase: resources
+      - path: Resources/com.edgeswitch.helper.plist
+        buildPhase: none
+    info:
+      path: Resources/Info.plist
+      properties:
+        CFBundleDisplayName: EdgeSwitch
+        CFBundleIdentifier: com.edgeswitch.app
+        CFBundleShortVersionString: "1.1.4"
+        CFBundleVersion: "7"
+        CFBundleIconFile: AppIcon
+        LSMinimumSystemVersion: "14.0"
+        NSHighResolutionCapable: true
+        NSHumanReadableCopyright: "EdgeSwitch · 本机解析覆盖"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edgeswitch.app
+        COMBINE_HIDPI_IMAGES: YES
+        CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    dependencies:
+      - package: EdgeSwitchCore
+        product: EdgeSwitchCore
+      - target: EdgeSwitchHelper
+        embed: false
+      - sdk: ServiceManagement.framework
+      - sdk: Security.framework
+    postCompileScripts:
+      - name: Embed restricted helper and launchd plist
+        script: |
+          set -eu
+          mkdir -p "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Library/LaunchDaemons"
+          /bin/cp -p "${BUILT_PRODUCTS_DIR}/EdgeSwitchHelper" "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/MacOS/EdgeSwitchHelper"
+          /bin/cp "${SRCROOT}/Resources/com.edgeswitch.helper.plist" "${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Library/LaunchDaemons/com.edgeswitch.helper.plist"
+        inputFiles:
+          - $(BUILT_PRODUCTS_DIR)/EdgeSwitchHelper
+          - $(SRCROOT)/Resources/com.edgeswitch.helper.plist
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/MacOS/EdgeSwitchHelper
+          - $(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Library/LaunchDaemons/com.edgeswitch.helper.plist
+  EdgeSwitchHelper:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/EdgeSwitchHelper
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edgeswitch.helper
+        CREATE_INFOPLIST_SECTION_IN_BINARY: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    dependencies:
+      - package: EdgeSwitchCore
+        product: EdgeSwitchCore
+      - sdk: Security.framework
+  EdgeSwitchUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - Tests/EdgeSwitchUITests
+    dependencies:
+      - target: EdgeSwitch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edgeswitch.uitests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  EdgeSwitch:
+    build:
+      targets:
+        EdgeSwitch: all
+        EdgeSwitchHelper: all
+    test:
+      targets: [EdgeSwitchUITests]

@@ -1,0 +1,47 @@
+# Build outputs and per-machine state
+.DS_Store
+.build/
+.swiftpm/
+build/
+DerivedData/
+Deliverables/
+**/bin/
+**/obj/
+**/publish/
+.vs/
+.idea/
+xcuserdata/
+*.xcuserstate
+*.xcresult/
+*.dSYM/
+*.user
+*.suo
+*.log
+*.app/
+*.exe
+*.dll
+*.zip
+__pycache__/
+
+# Credentials, signing material and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+
+# Internal logs, task prompts and design exploration stay local.
+/Evidence/
+/docs/superpowers/
+/docs/design/
+/docs/REQUIREMENTS.md
+/design-qa.md
+/Windows/design-qa.md
+/Design/*
+!/Design/2026-10-11-app-icon/
+/Design/2026-10-11-app-icon/*
+!/Design/2026-10-11-app-icon/EdgeSwitch-Icon.png

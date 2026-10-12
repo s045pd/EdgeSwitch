@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "domains": [{
+    "id": "11111111-1111-1111-1111-111111111111",
+    "hostname": "example.com",
+    "note": "Imported execution state is never actionable",
+    "settings": {"mode": "http", "scheme": "https", "port": 443, "path": "/", "expectedStatusCodes": [200, 204]},
+    "desiredIPv4": "1.1.1.1",
+    "candidates": [{
+      "id": "22222222-2222-2222-2222-222222222222",
+      "ip": "1.1.1.1",
+      "source": "manual",
+      "addedAt": 0,
+      "result": {
+        "attempts": [{"date": 86400.25, "connectedIP": "1.1.1.1", "tcp": "passed", "tls": "passed", "http": "passed", "statusCode": 200, "tcpMilliseconds": 8, "tlsMilliseconds": 12, "firstByteMilliseconds": 20, "health": "healthy", "bodyTruncated": false}],
+        "stale": false,
+        "networkID": "33333333-3333-3333-3333-333333333333"
+      }
+    }]
+  }],
+  "undo": {"before": [], "afterManagedDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "requestID": "44444444-4444-4444-4444-444444444444"},
+  "pending": {
+    "request": {"version": 1, "id": "44444444-4444-4444-4444-444444444444", "expectedDigest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "mappings": [{"hostname": "example.com", "ipv4": "1.1.1.1"}]},
+    "domainsAfter": [], "before": [], "afterManagedDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  }
+}

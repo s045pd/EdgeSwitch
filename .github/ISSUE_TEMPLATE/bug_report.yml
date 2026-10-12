@@ -1,0 +1,45 @@
+name: 错误反馈 / Bug report
+description: 提交可复现的问题，不要包含凭据或真实节点配置
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "安全漏洞请使用 Security → Report a vulnerability。不要粘贴订阅、UUID、密码、真实域名、完整 hosts 或未脱敏日志。"
+  - type: input
+    id: environment
+    attributes:
+      label: 平台、系统版本与架构 / Environment
+      placeholder: "例如 Windows 11 x64 / macOS 14 arm64"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本或 commit / Version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 使用示例域名和脱敏信息。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果 / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 脱敏错误 / Redacted diagnostics
+      description: 只提供必要错误文字，截图也请遮挡个人信息。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私检查 / Privacy check
+      options:
+        - label: 我没有上传凭据、订阅、完整节点配置或 hosts 备份。
+          required: true

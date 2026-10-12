@@ -1,0 +1,676 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		031897886FFE322648920011 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F18E40487D8A4D5B720C41ED /* ServiceManagement.framework */; };
+		15D8F3656A285B35A51FFC5E /* EdgeSwitchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDE10AF125D996BCD17576DC /* EdgeSwitchUITests.swift */; };
+		1629B5B5ED3FA29BC47F9932 /* GraphiteTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE67339CE3082BD5D8B3A1DE /* GraphiteTheme.swift */; };
+		30A40BE21749902E9A90BDD3 /* RouteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C94AE6482E23D5B970A1354 /* RouteViews.swift */; };
+		31CE318B23266D0F37715D16 /* DiscoveryPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1967461FFE5759E13D9118 /* DiscoveryPresentation.swift */; };
+		3949B11FC5C0FC6BA68623C6 /* PrivilegedHelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54350667788446D48F12D44C /* PrivilegedHelperClient.swift */; };
+		3E02C5BBFBF895CE6DF70735 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D6573B4F4C0AB4072F2CCB4 /* Security.framework */; };
+		5582FF5150E7341D07C39D37 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B62E823A2CF37FE8C03EDCD /* AppModel.swift */; };
+		6276017F951938A008DDB7B9 /* DiscoveryTestFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86309AD871AF066F797F9F07 /* DiscoveryTestFixtures.swift */; };
+		63CC0EC33507F70B32F6C9D2 /* DiscoveryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC1B200DBDA5AD17CB6BBC22 /* DiscoveryViews.swift */; };
+		6D9ED8B9341DDC36ADF58525 /* SystemNetworkObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B417B2D8CBFA2ABDBB360735 /* SystemNetworkObserver.swift */; };
+		71E8AB29F6B7F98D64B95C92 /* EdgeSwitchCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9077B4055720FC45E5564F84 /* EdgeSwitchCore */; };
+		81EF3E62E06BA0F81F239425 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD5E64176B5413A0C27174A /* MainWindow.swift */; };
+		842608306CE299BB7D72199B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E16B077EDD378464A3E5D14 /* main.swift */; };
+		928448A71C57350100DDC243 /* EdgeSwitchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1D9140043612BE910C41F1 /* EdgeSwitchApp.swift */; };
+		9B7534E0C508234BB93535D1 /* QuickPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A51FBD7220FED6702A024B6 /* QuickPanel.swift */; };
+		A17D7E386C62739D9085A838 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A725C4856692BBEAAF962737 /* ContentView.swift */; };
+		BB9A5D5F233F7086EFD77CC2 /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A4291DD0986EE80DAAADDA /* Sheets.swift */; };
+		D2B031EED03BD6628CA950BF /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A1B7C57217ECEFCC0FB4B37A /* AppIcon.icns */; };
+		E83D47CAF05387189A29E4A5 /* EdgeSwitchCore in Frameworks */ = {isa = PBXBuildFile; productRef = 183302747B20D0F99EA9A7CB /* EdgeSwitchCore */; };
+		F99292097E867EBED854A7A8 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D6573B4F4C0AB4072F2CCB4 /* Security.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2C4AF51676296C4ADFC6427C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6B4949E6D309C146A9FFD2F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A4CE196EC952D095E137600D;
+			remoteInfo = EdgeSwitchHelper;
+		};
+		D8D692AE3DFA90C7A1592FE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6B4949E6D309C146A9FFD2F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10C1EA1688B5191C7CC29D96;
+			remoteInfo = EdgeSwitch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02B7A4171D0ED02AB06D63D9 /* EdgeSwitchHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = EdgeSwitchHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B62E823A2CF37FE8C03EDCD /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		1E16B077EDD378464A3E5D14 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		25398986F14D6E1FB83D6072 /* CFresh */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CFresh; path = .; sourceTree = SOURCE_ROOT; };
+		4A1D9140043612BE910C41F1 /* EdgeSwitchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EdgeSwitchApp.swift; sourceTree = "<group>"; };
+		54350667788446D48F12D44C /* PrivilegedHelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelperClient.swift; sourceTree = "<group>"; };
+		5440D6A6AE0BD41FB6377F98 /* EdgeSwitch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EdgeSwitch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A51FBD7220FED6702A024B6 /* QuickPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickPanel.swift; sourceTree = "<group>"; };
+		6D6573B4F4C0AB4072F2CCB4 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		7FD5E64176B5413A0C27174A /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		86309AD871AF066F797F9F07 /* DiscoveryTestFixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryTestFixtures.swift; sourceTree = "<group>"; };
+		8C94AE6482E23D5B970A1354 /* RouteViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteViews.swift; sourceTree = "<group>"; };
+		A1B7C57217ECEFCC0FB4B37A /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		A4A4291DD0986EE80DAAADDA /* Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		A725C4856692BBEAAF962737 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AC1B200DBDA5AD17CB6BBC22 /* DiscoveryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryViews.swift; sourceTree = "<group>"; };
+		B417B2D8CBFA2ABDBB360735 /* SystemNetworkObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemNetworkObserver.swift; sourceTree = "<group>"; };
+		BDE10AF125D996BCD17576DC /* EdgeSwitchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EdgeSwitchUITests.swift; sourceTree = "<group>"; };
+		D37EA9F0254D4BEBB9455042 /* com.edgeswitch.helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = com.edgeswitch.helper.plist; sourceTree = "<group>"; };
+		DE67339CE3082BD5D8B3A1DE /* GraphiteTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphiteTheme.swift; sourceTree = "<group>"; };
+		F18E40487D8A4D5B720C41ED /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		F580DB2009632918A0F6726C /* EdgeSwitchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EdgeSwitchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB1967461FFE5759E13D9118 /* DiscoveryPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryPresentation.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A49250E1F3387AE339734934 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71E8AB29F6B7F98D64B95C92 /* EdgeSwitchCore in Frameworks */,
+				3E02C5BBFBF895CE6DF70735 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D06CC1373EB720FB1847C754 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E83D47CAF05387189A29E4A5 /* EdgeSwitchCore in Frameworks */,
+				031897886FFE322648920011 /* ServiceManagement.framework in Frameworks */,
+				F99292097E867EBED854A7A8 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		040B5311F945FE19AFEF0A74 = {
+			isa = PBXGroup;
+			children = (
+				866B44F80E6B227B1DB8E9C5 /* EdgeSwitchApp */,
+				0DBDCDC8AE24A9800F380A0E /* EdgeSwitchHelper */,
+				C21108E58ACD5FCFFA2B1C23 /* EdgeSwitchUITests */,
+				D2FEE49BDD325D5EA68999A7 /* Packages */,
+				3C0C34E7B9338CDCD21A5AFC /* Resources */,
+				6176F97B5E4905621D8B5D09 /* Frameworks */,
+				091D665CB7445B44A7B10955 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		091D665CB7445B44A7B10955 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5440D6A6AE0BD41FB6377F98 /* EdgeSwitch.app */,
+				02B7A4171D0ED02AB06D63D9 /* EdgeSwitchHelper */,
+				F580DB2009632918A0F6726C /* EdgeSwitchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0DBDCDC8AE24A9800F380A0E /* EdgeSwitchHelper */ = {
+			isa = PBXGroup;
+			children = (
+				1E16B077EDD378464A3E5D14 /* main.swift */,
+			);
+			name = EdgeSwitchHelper;
+			path = Sources/EdgeSwitchHelper;
+			sourceTree = "<group>";
+		};
+		3C0C34E7B9338CDCD21A5AFC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1B7C57217ECEFCC0FB4B37A /* AppIcon.icns */,
+				D37EA9F0254D4BEBB9455042 /* com.edgeswitch.helper.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6176F97B5E4905621D8B5D09 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6D6573B4F4C0AB4072F2CCB4 /* Security.framework */,
+				F18E40487D8A4D5B720C41ED /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		866B44F80E6B227B1DB8E9C5 /* EdgeSwitchApp */ = {
+			isa = PBXGroup;
+			children = (
+				1B62E823A2CF37FE8C03EDCD /* AppModel.swift */,
+				A725C4856692BBEAAF962737 /* ContentView.swift */,
+				FB1967461FFE5759E13D9118 /* DiscoveryPresentation.swift */,
+				86309AD871AF066F797F9F07 /* DiscoveryTestFixtures.swift */,
+				AC1B200DBDA5AD17CB6BBC22 /* DiscoveryViews.swift */,
+				4A1D9140043612BE910C41F1 /* EdgeSwitchApp.swift */,
+				DE67339CE3082BD5D8B3A1DE /* GraphiteTheme.swift */,
+				7FD5E64176B5413A0C27174A /* MainWindow.swift */,
+				54350667788446D48F12D44C /* PrivilegedHelperClient.swift */,
+				6A51FBD7220FED6702A024B6 /* QuickPanel.swift */,
+				8C94AE6482E23D5B970A1354 /* RouteViews.swift */,
+				A4A4291DD0986EE80DAAADDA /* Sheets.swift */,
+				B417B2D8CBFA2ABDBB360735 /* SystemNetworkObserver.swift */,
+			);
+			name = EdgeSwitchApp;
+			path = Sources/EdgeSwitchApp;
+			sourceTree = "<group>";
+		};
+		C21108E58ACD5FCFFA2B1C23 /* EdgeSwitchUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BDE10AF125D996BCD17576DC /* EdgeSwitchUITests.swift */,
+			);
+			name = EdgeSwitchUITests;
+			path = Tests/EdgeSwitchUITests;
+			sourceTree = "<group>";
+		};
+		D2FEE49BDD325D5EA68999A7 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				25398986F14D6E1FB83D6072 /* CFresh */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10C1EA1688B5191C7CC29D96 /* EdgeSwitch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A880731E0387FF63AF8B76C3 /* Build configuration list for PBXNativeTarget "EdgeSwitch" */;
+			buildPhases = (
+				4A7B0146E30704363C773DD3 /* Sources */,
+				D0FF126E474ECCBC8CCEBC43 /* Embed restricted helper and launchd plist */,
+				FC4EFB5777748A99A332BDC1 /* Resources */,
+				D06CC1373EB720FB1847C754 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				32A90CA9CC9FEB4D6F7E8F2A /* PBXTargetDependency */,
+			);
+			name = EdgeSwitch;
+			packageProductDependencies = (
+				183302747B20D0F99EA9A7CB /* EdgeSwitchCore */,
+			);
+			productName = EdgeSwitch;
+			productReference = 5440D6A6AE0BD41FB6377F98 /* EdgeSwitch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A4CE196EC952D095E137600D /* EdgeSwitchHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 883EE037941C3C633A3FAB73 /* Build configuration list for PBXNativeTarget "EdgeSwitchHelper" */;
+			buildPhases = (
+				640C11AEFFC849B95F582691 /* Sources */,
+				A49250E1F3387AE339734934 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EdgeSwitchHelper;
+			packageProductDependencies = (
+				9077B4055720FC45E5564F84 /* EdgeSwitchCore */,
+			);
+			productName = EdgeSwitchHelper;
+			productReference = 02B7A4171D0ED02AB06D63D9 /* EdgeSwitchHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+		C07138844F05134EE747A3D9 /* EdgeSwitchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1624ADBF3A2EC2990DFC6FA0 /* Build configuration list for PBXNativeTarget "EdgeSwitchUITests" */;
+			buildPhases = (
+				30C7600E1625E0844427CD84 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B4ED60584A4048ACE1CD037 /* PBXTargetDependency */,
+			);
+			name = EdgeSwitchUITests;
+			packageProductDependencies = (
+			);
+			productName = EdgeSwitchUITests;
+			productReference = F580DB2009632918A0F6726C /* EdgeSwitchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6B4949E6D309C146A9FFD2F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					10C1EA1688B5191C7CC29D96 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					A4CE196EC952D095E137600D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					C07138844F05134EE747A3D9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+						TestTargetID = 10C1EA1688B5191C7CC29D96;
+					};
+				};
+			};
+			buildConfigurationList = DDFC245F0C62F2A7B281D55B /* Build configuration list for PBXProject "EdgeSwitch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 040B5311F945FE19AFEF0A74;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				218A6A4A0D3002A1F4360C80 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 091D665CB7445B44A7B10955 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10C1EA1688B5191C7CC29D96 /* EdgeSwitch */,
+				A4CE196EC952D095E137600D /* EdgeSwitchHelper */,
+				C07138844F05134EE747A3D9 /* EdgeSwitchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC4EFB5777748A99A332BDC1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2B031EED03BD6628CA950BF /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D0FF126E474ECCBC8CCEBC43 /* Embed restricted helper and launchd plist */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/EdgeSwitchHelper",
+				"$(SRCROOT)/Resources/com.edgeswitch.helper.plist",
+			);
+			name = "Embed restricted helper and launchd plist";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/MacOS/EdgeSwitchHelper",
+				"$(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Library/LaunchDaemons/com.edgeswitch.helper.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nmkdir -p \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Library/LaunchDaemons\"\n/bin/cp -p \"${BUILT_PRODUCTS_DIR}/EdgeSwitchHelper\" \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/MacOS/EdgeSwitchHelper\"\n/bin/cp \"${SRCROOT}/Resources/com.edgeswitch.helper.plist\" \"${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/Library/LaunchDaemons/com.edgeswitch.helper.plist\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30C7600E1625E0844427CD84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15D8F3656A285B35A51FFC5E /* EdgeSwitchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A7B0146E30704363C773DD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5582FF5150E7341D07C39D37 /* AppModel.swift in Sources */,
+				A17D7E386C62739D9085A838 /* ContentView.swift in Sources */,
+				31CE318B23266D0F37715D16 /* DiscoveryPresentation.swift in Sources */,
+				6276017F951938A008DDB7B9 /* DiscoveryTestFixtures.swift in Sources */,
+				63CC0EC33507F70B32F6C9D2 /* DiscoveryViews.swift in Sources */,
+				928448A71C57350100DDC243 /* EdgeSwitchApp.swift in Sources */,
+				1629B5B5ED3FA29BC47F9932 /* GraphiteTheme.swift in Sources */,
+				81EF3E62E06BA0F81F239425 /* MainWindow.swift in Sources */,
+				3949B11FC5C0FC6BA68623C6 /* PrivilegedHelperClient.swift in Sources */,
+				9B7534E0C508234BB93535D1 /* QuickPanel.swift in Sources */,
+				30A40BE21749902E9A90BDD3 /* RouteViews.swift in Sources */,
+				BB9A5D5F233F7086EFD77CC2 /* Sheets.swift in Sources */,
+				6D9ED8B9341DDC36ADF58525 /* SystemNetworkObserver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		640C11AEFFC849B95F582691 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				842608306CE299BB7D72199B /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2B4ED60584A4048ACE1CD037 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10C1EA1688B5191C7CC29D96 /* EdgeSwitch */;
+			targetProxy = D8D692AE3DFA90C7A1592FE3 /* PBXContainerItemProxy */;
+		};
+		32A90CA9CC9FEB4D6F7E8F2A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A4CE196EC952D095E137600D /* EdgeSwitchHelper */;
+			targetProxy = 2C4AF51676296C4ADFC6427C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03B16F34D0FAAC95F3B0ED87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.helper;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		0D1255C40F2E4DE17A307C6E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.app;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		185FE4B10BD0E87A73793469 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.helper;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1987F66A77F704A4410B71E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		22C25CAABE6DC45E457D2DF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = EdgeSwitch;
+			};
+			name = Release;
+		};
+		A4FDDB5770C7AA3BB17BC1BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.app;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C6C34FA5EEC88940EF26867D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edgeswitch.uitests;
+				SDKROOT = macosx;
+				TEST_TARGET_NAME = EdgeSwitch;
+			};
+			name = Debug;
+		};
+		F66FE9B4E3FDB1E50B3F66B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1624ADBF3A2EC2990DFC6FA0 /* Build configuration list for PBXNativeTarget "EdgeSwitchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6C34FA5EEC88940EF26867D /* Debug */,
+				22C25CAABE6DC45E457D2DF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		883EE037941C3C633A3FAB73 /* Build configuration list for PBXNativeTarget "EdgeSwitchHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				185FE4B10BD0E87A73793469 /* Debug */,
+				03B16F34D0FAAC95F3B0ED87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A880731E0387FF63AF8B76C3 /* Build configuration list for PBXNativeTarget "EdgeSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4FDDB5770C7AA3BB17BC1BD /* Debug */,
+				0D1255C40F2E4DE17A307C6E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DDFC245F0C62F2A7B281D55B /* Build configuration list for PBXProject "EdgeSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F66FE9B4E3FDB1E50B3F66B6 /* Debug */,
+				1987F66A77F704A4410B71E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		218A6A4A0D3002A1F4360C80 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		183302747B20D0F99EA9A7CB /* EdgeSwitchCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EdgeSwitchCore;
+		};
+		9077B4055720FC45E5564F84 /* EdgeSwitchCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EdgeSwitchCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6B4949E6D309C146A9FFD2F0 /* Project object */;
+}
